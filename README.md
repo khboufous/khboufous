@@ -12,6 +12,7 @@ Avec plus de **18 ans d'expérience** au sein d'**ELOUARD.COM** (Meknès, Maroc)
 * **Gestion de Projet IT :** Architecture logicielle, rédaction de cahiers des charges, pilotage technique et encadrement d'équipes (depuis 2016).
 * **Systèmes & Réseaux :** Administration Active Directory, configuration de switches, câblage réseau, maintenance et sécurisation de parcs informatiques.
 * **Intelligence Artificielle & Productivité :** Automatisation de traitements documentaires (PDF/Python), assistance au développement, analyse de données et synthèse décisionnelle.
+* **Environnements & Outils (IDE) :** WINDEV / WEBDEV • PhpStorm • Visual Studio Code • Git / GitHub
 
 ---
 
