@@ -10,7 +10,7 @@ Avec plus de **18 ans d'expérience** au sein d'**ELOUARD.COM** (Meknès, Maroc)
 
 * **Développement & Bases de données :** `WINDEV` • `WEBDEV` • `WINDEV Mobile` • `PHP` • `JavaScript / jQuery` • `HTML5 / CSS3` • `Python` • `MySQL`
 * **Gestion de Projet IT :** Architecture logicielle, rédaction de cahiers des charges, pilotage technique et encadrement d'équipes (depuis 2016).
-* **Systèmes & Réseaux :** Administration Active Directory, configuration de switches, câblage réseau, maintenance et sécurisation de parcs informatiques.
+* **Systèmes & Réseaux :** Administration Active Directory, Linux (administration & SSH/Termius), Samba (partage de fichiers), configuration de switches, câblage réseau et sécurisation de parcs informatiques.
 * **Intelligence Artificielle & Productivité :** Automatisation de traitements documentaires (PDF/Python), assistance au développement, analyse de données et synthèse décisionnelle.
 * **Environnements & Outils (IDE) :** WINDEV / WEBDEV • PhpStorm • Visual Studio Code • Git / GitHub
 
