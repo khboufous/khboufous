@@ -1,40 +1,126 @@
-### Bonjour, je suis Khalid Boufous 👋
+# Bonjour, je suis Khalid Boufous 👋
 
-**Chef de Projet IT | Développeur d'Applications (Web, Desktop & Mobile) | Administrateur Systèmes & Réseaux**
+### Chef de Projet IT | IT Project Manager | Application Developer | Systems & Network Administrator
 
-Avec plus de **18 ans d'expérience** au sein d'**ELOUARD.COM** (Meknès, Maroc), je conçois, développe et pilote des solutions logicielles sur mesure à forte valeur ajoutée, tout en assurant la gestion d'infrastructures réseaux et l'intégration d'outils d'Intelligence Artificielle. En parallèle, je poursuis une **Licence en Droit Financier et des Affaires** (FSJES Meknès), alliant ainsi maîtrise technique et compréhension des enjeux juridiques et financiers des entreprises.
+Professionnel de l'informatique avec plus de 18 ans d'expérience chez **ELOUARD.COM**, à Meknès, au Maroc.
 
----
+IT professional with over 18 years of experience at **ELOUARD.COM**, based in Meknes, Morocco.
 
-### 🛠️ Compétences Techniques & Domaines d'Expertise
+Je conçois, développe et pilote des solutions informatiques adaptées aux besoins des entreprises : applications Web, Desktop et Mobile, infrastructures systèmes et réseaux, et intégration d'outils d'intelligence artificielle.
 
-* **Développement & Bases de données :** `WINDEV` • `WEBDEV` • `WINDEV Mobile` • `PHP` • `JavaScript / jQuery` • `HTML5 / CSS3` • `Python` • `MySQL`
-* **Gestion de Projet IT :** Architecture logicielle, rédaction de cahiers des charges, pilotage technique et encadrement d'équipes (depuis 2016).
-* **Systèmes & Réseaux :** Administration Active Directory, Linux (administration & SSH/Termius), Samba (partage de fichiers), configuration de switches, câblage réseau et sécurisation de parcs informatiques.
-* **Intelligence Artificielle & Productivité :** Automatisation de traitements documentaires (PDF/Python), assistance au développement, analyse de données et synthèse décisionnelle.
-* **Environnements & Outils (IDE) :** WINDEV / WEBDEV • PhpStorm • Visual Studio Code • Git / GitHub
+I design, develop and lead business-oriented IT solutions, including Web, Desktop and Mobile applications, systems and network infrastructure, and AI tool integration.
 
 ---
 
-### 🚀 Réalisations & Projets Clés (Architecture & Pilotage)
+## 🚀 Professional Highlights | Points forts professionnels
 
-* **Plateforme Multi-Acteurs de Gestion des Sinistres Automobiles :** Solution reliant assureurs, prestataires, ateliers et assurés (géolocalisation des sinistres, véhicules de remplacement, planning, facturation en ligne, notifications SMS/E-mail et tableaux de bord).
-* **Solutions Restauration & Hôtellerie :** Applications mobiles et web intégrant des QR Codes pour la gestion des commandes, la facturation et l'encaissement multi-paiement.
-* **Plateforme de Gestion Immobilière :** Suivi complet du parc immobilier avec tableaux de bord décisionnels et affichage dynamique sur écrans.
-* **ERP Interne & Gestion Auto Qualité (GAQ) :** Suivi des tâches, congés, édition de bulletins de paie, gestion des droits d'accès, suivi des tickets qualité et automatisation des alertes.
-* **Extraction Intelligente & Contrôle de Données :** Traitement automatisé de documents PDF, double saisie de vérification et reporting statistique.
-* **Application Web d'Accessibilité :** Planification de rendez-vous et calcul d'itinéraires optimisés pour personnes à mobilité réduite.
+- **Pilotage technique depuis 2016 | Technical leadership since 2016**  
+  Coordination et suivi de projets informatiques, de la conception à la mise en œuvre.  
+  Coordinating and overseeing IT projects from design through implementation.
+
+- **Développement applicatif | Application Development**  
+  Conception de solutions métiers Web, Desktop et Mobile.  
+  Designing and developing business applications for Web, Desktop and Mobile platforms.
+
+- **Systèmes & Réseaux | Systems & Networks**  
+  Administration des systèmes, réseaux et infrastructures informatiques.  
+  Administration of systems, networks and IT infrastructure.
+
+- **Transformation numérique | Digital Transformation**  
+  Intégration d'outils d'intelligence artificielle et amélioration des processus métiers.  
+  Integrating AI tools and improving business processes.
+
+- **Solutions sur mesure | Custom Solutions**  
+  Analyse des besoins et développement de solutions adaptées aux utilisateurs.  
+  Requirements analysis and development of solutions tailored to user needs.
 
 ---
 
-### 🎓 Formation & Distinctions
+## 🛠️ Technologies & Tools | Technologies et outils
 
-* **Licence en Droit Financier et des Affaires (Parcours Arabe)** — *En cours* | FSJES Meknès
-* **Technicien Spécialisé en Développement Informatique (TSDI)** | ISTAG Meknès — *1er Prix Régional (2006) & Participation Nationale à Casablanca*
+**Development | Développement**
+- WINDEV
+- WEBDEV
+- WINDEV Mobile
+- PHP
+- Python
+- JavaScript / jQuery
+- HTML5 / CSS3
+
+**Database | Base de données**
+- MySQL
+
+**Systems & Networks | Systèmes et réseaux**
+- Linux
+- Active Directory
+- SSH / Termius
+- Samba
+- Network switches and infrastructure
+
+**Tools | Outils**
+- Git / GitHub
+- PhpStorm
+- Visual Studio Code
 
 ---
 
-### 📫 Me contacter
+## 💼 Projects & Achievements | Projets et réalisations
 
-* 💼 **LinkedIn :** [linkedin.com/in/khalid-boufous](https://www.linkedin.com/in/khalid-boufous)
-* 📍 **Localisation :** Meknès, Maroc
+Selected projects and business solutions developed as part of my professional experience.
+
+Quelques exemples de solutions développées dans le cadre de mon expérience professionnelle.
+
+- **Automotive Claims Management Platform | Plateforme de gestion des sinistres automobiles**  
+  A multi-stakeholder platform for managing and tracking automotive claims.  
+  Une plateforme de gestion et de suivi des sinistres impliquant plusieurs intervenants.
+
+- **Hospitality & Restaurant Solutions | Solutions hôtelières et de restauration**  
+  Applications featuring QR Code-based services.  
+  Applications intégrant notamment des fonctionnalités accessibles par QR Code.
+
+- **Real Estate Management | Gestion immobilière**  
+  Applications dedicated to real estate activity management.  
+  Applications dédiées au suivi et à la gestion des activités immobilières.
+
+- **Internal ERP & GAQ | ERP interne & GAQ**  
+  Business applications supporting internal management and process monitoring.  
+  Solutions de gestion et de suivi des processus internes.
+
+- **Intelligent Data Extraction & Verification | Extraction intelligente et contrôle de données**  
+  Automated extraction of information from PDF documents, double data-entry verification and statistical reporting.  
+  Extraction automatisée d'informations depuis des documents PDF, double contrôle de saisie des données et reporting statistique.
+
+- **Accessibility & Mobility | Accessibilité et mobilité**  
+  A Web application for appointment scheduling and route calculation adapted to people with reduced mobility.  
+  Une application Web facilitant la planification de rendez-vous et le calcul d'itinéraires adaptés aux personnes à mobilité réduite.
+
+*These projects are described for professional presentation purposes. Company repositories and internal resources are not publicly shared.*
+
+*Ces projets sont présentés à titre descriptif. Les dépôts et ressources internes de l'entreprise ne sont pas publiés.*
+
+---
+
+## 🎓 Education | Formation
+
+- **Licence in Financial and Business Law** — FSJES Meknes (in progress).  
+  Licence en Droit Financier et des Affaires — FSJES Meknès (en cours).
+
+- **Specialized Technician Diploma in IT Development (TSDI)** — ISTAG Meknes.  
+  Technicien Spécialisé en Développement Informatique — ISTAG Meknès.
+
+- **IT Competition:** First regional prize in 2006 and participation in the national competition in Casablanca.  
+  Concours informatique : premier prix régional en 2006 et participation au concours national à Casablanca.
+
+---
+
+## 📫 Contact
+
+- **LinkedIn:** [linkedin.com/in/khalid-boufous](https://www.linkedin.com/in/khalid-boufous)
+- **GitHub:** [github.com/khboufous](https://github.com/khboufous)
+- **Location:** Meknes, Morocco | Meknès, Maroc
+
+---
+
+*Building practical technology solutions through software development, technical leadership and continuous improvement.*
+
+*Concevoir des solutions technologiques utiles grâce au développement informatique, au pilotage technique et à l'amélioration continue.*
