@@ -38,12 +38,19 @@ I design, develop and lead IT solutions tailored to business needs, including We
 
 ## 🛠️ Technologies & Tools | Technologies et outils
 
+<p align="left">
+  <img src="https://img.shields.io/badge/WINDEV-0078D4?style=for-the-badge" alt="WINDEV"/>
+  <img src="https://img.shields.io/badge/WEBDEV-0078D4?style=for-the-badge" alt="WEBDEV"/>
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
+</p>
+
 **Development | Développement**
-- WINDEV
-- WEBDEV
-- WINDEV Mobile
-- PHP
-- Python
+- WINDEV, WEBDEV, WINDEV Mobile
+- PHP, Python
 - JavaScript / jQuery
 - HTML5 / CSS3
 
@@ -52,7 +59,7 @@ I design, develop and lead IT solutions tailored to business needs, including We
 
 **Systems & Networks | Systèmes et réseaux**
 - Linux
-- Windows Server / Active Directory
+- Active Directory
 - SSH / Termius
 - Samba
 - Network switches and infrastructure
@@ -65,10 +72,6 @@ I design, develop and lead IT solutions tailored to business needs, including We
 ---
 
 ## 💼 Projects & Achievements | Projets et réalisations
-
-Selected projects and business solutions developed as part of my professional experience.
-
-Quelques exemples de solutions développées dans le cadre de mon expérience professionnelle.
 
 ### 🚗 Automotive Claims Management Platform
 **Plateforme de gestion des sinistres automobiles**
